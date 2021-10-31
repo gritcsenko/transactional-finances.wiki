@@ -1,0 +1,1 @@
+Describes User actor and how it interacts with the application
