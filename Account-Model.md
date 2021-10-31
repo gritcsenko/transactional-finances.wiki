@@ -1,0 +1,1 @@
+Describes account model
